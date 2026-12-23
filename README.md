@@ -6,7 +6,7 @@ A nonlinear model of a two-wheeled inverted pendulum robot with a 0 to 3 kg payl
 
 **Tools:** MATLAB R20xx, Simulink, Control System Toolbox · **Author:** Maher Alaa Aldeen, M.Sc. Mechatronics, University of Duisburg-Essen
 
-![Two-wheeled inverted pendulum schematic and free-body diagrams](figures/Fig01_TWIP_Schematic_FBD.png)
+![Two-wheeled inverted pendulum schematic and free-body diagrams](figures/01TWIPSchematicFBD.png)
 
 ## At a glance
 
@@ -62,27 +62,27 @@ flowchart LR
 ## Key figures
 
 **Cascaded PID: Simulink model.**
-![Cascaded PID block diagram](figures/Fig05_Cascaded_Block_Diagram.png)
+![Cascaded PID block diagram](figures/05CascadedBlockDiagram.png)
 
 **LQR with Luenberger observer: Simulink model.**
-![LQR and observer block diagram](figures/Fig21_LQR_Observer_Block_Diagram.png)
+![LQR and observer block diagram](figures/20LQRSetup.png)
 
 **LQR payload sweep, 0 to 3 kg with fixed gains.**
-![LQR payload sweep](figures/Fig25_LQR_Payload_Sweep.png)
+![LQR payload sweep](figures/24LQRPayloadSweep.png)
 
 **Torque pulse, cascaded PID.**
-![PID disturbance rejection](figures/Fig20_PID_Disturbance_Rejection.png)
+![PID disturbance rejection](figures/19CascadedPIDDisturbanceResult.png)
 
 **Torque pulse, LQR with observer.**
-![LQR disturbance rejection](figures/Fig28_LQR_Disturbance_Rejection.png)
+![LQR disturbance rejection](figures/28LQRObserverDisturbanceRejection.png)
 
-All 28 figures of the report are in [`figures/`](figures/).
+All figures of the report are in [`figures/`](figures/).
 
 ## Repository layout
 
 ```
 report/     full report as PDF
-figures/    all figures of the report (Fig01 to Fig28)
+figures/    all figures of the report
 matlab/     mathematical derivation, model functions and test scripts
 simulink/   Cascade_Control_PID.slx and LQR_Observer.slx
 ```
