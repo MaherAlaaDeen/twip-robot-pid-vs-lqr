@@ -6,7 +6,7 @@ A nonlinear model of a two-wheeled inverted pendulum robot with a 0 to 3 kg payl
 
 **Tools:** MATLAB R20xx, Simulink, Control System Toolbox · **Author:** Maher Alaa Aldeen, M.Sc. Mechatronics, University of Duisburg-Essen
 
-![Two-wheeled inverted pendulum schematic and free-body diagrams](figures/01TWIPSchematicFBD.png)
+![Two-wheeled inverted pendulum schematic and free-body diagrams](figures/01TWIPSchematicFBD.jpeg)
 
 ## At a glance
 
